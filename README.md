@@ -1,6 +1,9 @@
 # colorectal-polyps
 # MCA-UNet: Multi-scale Context and Attention U-Net for Polyp Segmentation
 
+<img width="5750" height="3808" alt="compare_val_4samples" src="https://github.com/user-attachments/assets/31906cfd-2535-4c7b-be9b-f5883b3d0d50" />
+
+
 本项目面向**结直肠息肉图像分割**任务，在经典 U-Net 的基础上引入两个改进模块：
 
 * **MCCB**：Multi-scale Context Convolution Block
